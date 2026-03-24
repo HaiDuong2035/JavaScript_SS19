@@ -1,0 +1,9 @@
+web quản lý cái gì: quản lý sản phẩm
+sản phẩm có những thuộc tính gì?: id (num), tên (str), ảnh (str), mô tả (str), giá (num)
+các bước để render sản phẩm:
+    - tạo 1 thẻ div ở file html
+    - lấy thẻ div ra file js (thẻ cha)
+    - duyệt mảng list:
+        - tạo 1 thẻ con
+        - dùng innerHTML để đẩy dữ liệu vào thẻ con
+        - cho thẻ con vào thẻ cha
